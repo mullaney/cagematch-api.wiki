@@ -2,10 +2,6 @@
 
 Welcome to the cagematch-api wiki!
 
-## Dev notes:
-
-
-
 ## Dev Notes
 
 To reset the db in production run (note you should only use this pre-launch):
