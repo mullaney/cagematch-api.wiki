@@ -7,7 +7,7 @@ Welcome to the cagematch-api wiki!
 To reset the db in production run (note you should only use this pre-launch):
 
 ```
-heroku restart && heroku pg:reset DATABASE --confirm cage-match-api && heroku run rake db:migrate && heroku run rake db:seed
+heroku restart && heroku pg:reset DATABASE --confirm cagematch-api && heroku run rake db:migrate && heroku run rake db:seed
 ```
 
 To reset the db in development simply use:
